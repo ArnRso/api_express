@@ -1,0 +1,16 @@
+{
+  "name": "api-express",
+  "version": "1.0.0",
+  "description": "Simple Express API with JSON data",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["express", "api", "node"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
